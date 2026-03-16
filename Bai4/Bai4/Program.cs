@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+
+class Program
+{
+    static void Main()
+    {
+        Console.OutputEncoding = System.Text.Encoding.UTF8;
+        Console.WriteLine("Sinh viên: Lê Việt Hưng - MSV: 23115053122313");
+
+        List<int> numbers = new List<int> { 1, 2, 3, 4, 6, 9 };
+
+        int count = numbers.Count(x => x % 2 == 0);
+
+        Console.WriteLine("Số chẵn: " + count);
+    }
+}
